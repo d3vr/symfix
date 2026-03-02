@@ -1,0 +1,14 @@
+[project]
+name = "symfix"
+version = "0.1.0"
+description = "Interactive CLI to repair broken symlinks grouped by broken target parent"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+symfix = "symfix:main"
+
+[build-system]
+requires = ["hatchling>=1.24.2"]
+build-backend = "hatchling.build"
